@@ -21,7 +21,7 @@ Every release attaches the installer under the fixed asset name `ChronoShift.dmg
 ### System Requirements
 
 - macOS 13 Ventura or later
-- Apple Silicon Mac only (M1–M4)
+- Apple Silicon Mac only
 - Intel Macs and Windows are not supported
 
 ## First Launch (Not Yet Notarized)
@@ -39,7 +39,7 @@ SHA-256 checksums for the release assets are listed in each release's notes.
 ## Free vs Pro
 
 - **Free**: $0, no time limit. Includes the 3 core modes, 2 dial styles (Classic & Ticks), 5 matte palettes, and core window controls.
-- **Pro**: one-time purchase ($7.99 USD / ¥980 JPY / CN¥38 CNY incl. tax, no subscription). Unlocks Position Lock (click-through), continuous 0.5×–3.0× speed control (20–120s per cycle), custom presets, all 5 dial styles, and all 8 palettes plus per-element custom hex colors. One personal license covers up to 3 Macs you own simultaneously.
+- **Pro**: one-time purchase ($7.99 USD / ¥980 JPY / CN¥38 CNY, no subscription; local taxes are shown at checkout). Unlocks Position Lock (click-through), continuous 0.5×–3.0× speed control (20–120s per cycle), custom presets, all 5 dial styles, and all 8 palettes plus per-element custom hex colors. One personal license covers up to 3 Macs you own simultaneously.
 
 You can try all Pro features over your own wallpaper with the built-in **Pro Preview** before purchasing. See the pricing section on the [official website](https://chronoshift.johnbardera.work/) for purchase and license activation details.
 
