@@ -1,37 +1,55 @@
 # ChronoShift Releases
 
-ChronoShift（macOS 用の常駐透過アナログ時計）の公式ダウンロード・更新ファイル配布リポジトリです。
+Official download and update distribution repository for **ChronoShift**, a translucent analog clock utility for macOS.
 
-## 公式サイト
+## Official Website
 
-製品の概要・機能・料金・特定商取引法に基づく表記は、こちらの LP をご確認ください。
+See the landing page for the product overview, features, pricing, and legal notices.
 
-- https://chronoshift.johnbardera.work/
+- English: https://chronoshift.johnbardera.work/en/
+- 日本語: https://chronoshift.johnbardera.work/
+- 简体中文: https://chronoshift.johnbardera.work/zh/
 
-## ダウンロード
+## Download
 
-- **最新版（固定 URL）**: https://github.com/John-bardera/chronoshift-releases/releases/latest/download/ChronoShift.dmg
-- [最新リリース](https://github.com/John-bardera/chronoshift-releases/releases/latest)（リリースノート・更新履歴）
-- [すべてのリリース](https://github.com/John-bardera/chronoshift-releases/releases)
+- **Latest version (fixed URL):** https://github.com/John-bardera/chronoshift-releases/releases/latest/download/ChronoShift.dmg
+- [Latest release](https://github.com/John-bardera/chronoshift-releases/releases/latest) (release notes and changelog)
+- [All releases](https://github.com/John-bardera/chronoshift-releases/releases)
 
-各リリースには常に固定名 `ChronoShift.dmg` のアセットを添付します。LP 側は常に latest の固定名を参照するため、バージョンアップのたびに LP を更新する必要はありません。
+Every release attaches the installer under the fixed asset name `ChronoShift.dmg`. The official site always links to the `latest` URL, so no site update is needed for new versions.
 
-### 動作環境
+### System Requirements
 
-- macOS 13 Ventura 以降
-- Apple Silicon（M1〜M4 チップ搭載 Mac）専用
-- Intel Mac / Windows には対応していません
+- macOS 13 Ventura or later
+- Apple Silicon Mac only (M1–M4)
+- Intel Macs and Windows are not supported
 
-## Free 版と Pro 版
+## First Launch (Not Yet Notarized)
 
-- **Free 版**: ¥0・期間制限なし。基本 3 モードや 2 種類の文字盤、5 色の配色を利用できます。
-- **Pro 版**: ¥980（税込・買い切り）。クリック透過、秒数の自由調整、全 5 文字盤、全 8 色＋詳細配色などが利用できます。Free 版内の「Pro Preview」で購入前に機能を確認できます。
+As an early independent release, this build is currently **not notarized by Apple**. On first launch, macOS Gatekeeper requires a one-time manual approval (subsequent launches open normally):
 
-購入・ライセンス認証については LP の「価格」セクションをご確認ください。
+1. Move `ChronoShift.app` to `/Applications` and try opening it once, then click **Done** on the warning dialog.
+2. Within **1 hour**, open **System Settings → Privacy & Security**, scroll down to the Security section, and click **Open Anyway**.
+3. Confirm **Open** and enter your login password when prompted.
 
-## サポート
+On macOS 14 Sonoma or earlier, you can also Control-click `ChronoShift.app` → **Open**.
 
-- お問い合わせ: support@johnbardera.work
-- 不具合報告・ご要望: [GitHub Issues](https://github.com/John-bardera/chronoshift-releases/issues)
+SHA-256 checksums for the release assets are listed in each release's notes.
 
-※ Issues は公開の場です。ライセンスキー・注文番号・メールアドレス等の個人情報は記載しないでください。購入やライセンスに関する連絡はメール窓口へお願いします。
+## Free vs Pro
+
+- **Free**: $0, no time limit. Includes the 3 core modes, 2 dial styles (Classic & Ticks), 5 matte palettes, and core window controls.
+- **Pro**: one-time purchase ($7.99 USD / ¥980 JPY / CN¥38 CNY incl. tax, no subscription). Unlocks Position Lock (click-through), continuous 0.5×–3.0× speed control (20–120s per cycle), custom presets, all 5 dial styles, and all 8 palettes plus per-element custom hex colors. One personal license covers up to 3 Macs you own simultaneously.
+
+You can try all Pro features over your own wallpaper with the built-in **Pro Preview** before purchasing. See the pricing section on the [official website](https://chronoshift.johnbardera.work/) for purchase and license activation details.
+
+## Privacy
+
+ChronoShift collects **no in-app telemetry**. All preferences are stored locally in JSON. Outbound network requests occur only for startup update checks and optional online license activation or deactivation.
+
+## Support
+
+- Contact: support@johnbardera.work
+- Bug reports and feature requests: [GitHub Issues](https://github.com/John-bardera/chronoshift-releases/issues)
+
+GitHub Issues are public. Please do not include license keys, order numbers, email addresses, or other personal information. For purchase and licensing matters, contact the email address above.
